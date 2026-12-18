@@ -1,278 +1,126 @@
-E-Commerce Sales & Customer Order Management System
+# E-Commerce SQL Analysis
 
-Project Overview
+A PostgreSQL project exploring e-commerce customers, products, orders, sales, and payments through practical SQL queries.
 
-This project focuses on analyzing an E-Commerce business using SQL and PostgreSQL. The objective is to design a relational database, manage customer and product information, and extract meaningful business insights through SQL queries.
+## Project Overview
 
-The project covers real-world business scenarios involving customer orders, product sales, revenue analysis, payment tracking, and order management.
+The goal of this project is to build a relational e-commerce database and use SQL to answer business questions about sales performance, customer activity, products, and payments.
 
-Tools & Technologies
+## Tools
 
-Database: PostgreSQL
+- **Database:** PostgreSQL
+- **Language:** SQL
+- **Editor:** Visual Studio Code / pgAdmin
+- **Dataset:** Custom e-commerce dataset
 
-Language: SQL
+## Database Schema
 
-IDE: Visual Studio Code / pgAdmin
+The database contains five related tables:
 
-Dataset: Custom E-Commerce Dataset
+| Table | Purpose |
+|---|---|
+| `customers` | Customer details |
+| `products` | Product names, categories, prices, and stock |
+| `orders` | Customer orders, dates, and order statuses |
+| `order_items` | Products and quantities included in each order |
+| `payments` | Payment methods, amounts, and payment statuses |
 
-Database Structure
+### Table Relationships
 
-The database consists of five relational tables:
+- `customers` → `orders` (one-to-many)
+- `orders` → `order_items` (one-to-many)
+- `products` → `order_items` (one-to-many)
+- `orders` → `payments` (one-to-many)
 
-Table
+## Dataset Summary
 
-Description
+| Table | Records |
+|---|---:|
+| Customers | 150 |
+| Products | 100 |
+| Orders | 120 |
+| Order Items | 254 |
+| Payments | 120 |
+| **Total** | **744** |
 
-Customers
+## SQL Skills & Analysis
 
-Stores customer information
+The project is being developed progressively, from foundational SQL to more advanced concepts.
 
-Products
+### Basic SQL
+- `SELECT`, `WHERE`, and `ORDER BY`
+- Pattern matching with `LIKE`
+- `UPDATE` and `DELETE`
 
-Stores product details, categories, prices and stock
+### Aggregate Functions
+- `SUM()`, `AVG()`, `COUNT()`, `MIN()`, and `MAX()`
+- `GROUP BY` and `HAVING`
+- Revenue, average price, order counts, top-selling products, and category-wise sales
 
-Orders
+### Joins
+- `INNER JOIN` and `LEFT JOIN`
+- Joining multiple related tables
+- Customer order details
+- Products and quantities sold
+- Customers with no orders
+- Order, product, customer, and payment reporting
 
-Maintains customer order information
+### Further Topics — Planned
+- **Subqueries:** Above-average product prices, customer order comparisons, and products never ordered
+- **Window functions:** Rankings, row numbers, running totals, and sales contribution
+- **CTEs:** Top customers, monthly revenue, and category performance
+- **CASE WHEN:** Customer, product, payment, and order categorization
+- **Views and stored procedures:** Reusable reports and common database operations
 
-Order Items
+## Business Questions
 
-Stores individual products associated with each order
+This project aims to answer questions such as:
 
-Payments
+- What is the total revenue?
+- Which products sell the most?
+- Which product categories generate the highest sales?
+- Which customers have never placed an order?
+- How many orders has each customer placed?
+- What is the payment-status distribution?
+- How does revenue change over time?
 
-Contains payment methods, amounts and payment statuses
+## Repository Structure
 
-Entity Relationships
-
-Customers → Orders (One-to-Many)
-
-Orders → Order Items (One-to-Many)
-
-Products → Order Items (One-to-Many)
-
-Orders → Payments (One-to-Many)
-
-Dataset Overview
-
-Table
-
-Records
-
-Customers
-
-150
-
-Products
-
-100
-
-Orders
-
-120
-
-Order Items
-
-254
-
-Payments
-
-120
-
-Total
-
-744
-
-SQL Concepts Covered
-
-1. Basic SQL Operations
-
-SELECT and WHERE
-
-Filtering records
-
-Sorting data using ORDER BY
-
-Pattern matching using LIKE
-
-UPDATE statements
-
-DELETE statements
-
-2. Aggregate Functions
-
-SUM()
-
-AVG()
-
-COUNT()
-
-MIN()
-
-MAX()
-
-GROUP BY
-
-HAVING
-
-Business analysis:
-
-Calculate total revenue.
-
-Find average product price.
-
-Count total orders.
-
-Identify the highest-selling product.
-
-Calculate category-wise sales.
-
-Find total orders placed by each customer.
-
-3. Joins
-
-INNER JOIN
-
-LEFT JOIN
-
-Multi-table joins
-
-Business analysis:
-
-Display customer names with order details.
-
-Display product names and quantities sold.
-
-Identify customers who have never placed an order.
-
-Display order details with payment information.
-
-Generate a complete customer, product, order and payment report.
-
-4. Subqueries
-
-Find products priced above the average product price.
-
-Identify customers who placed more orders than the average.
-
-Find the second-highest product price.
-
-Find customers who have placed at least one order.
-
-Identify products that have never been ordered.
-
-5. Window Functions
-
-RANK()
-
-ROW_NUMBER()
-
-Running totals
-
-Customer revenue ranking
-
-Category-wise sales contribution
-
-6. Common Table Expressions (CTEs)
-
-Top 5 customers by purchase amount.
-
-Monthly revenue analysis.
-
-Customers with more than three orders.
-
-Category-wise sales performance.
-
-7. CASE WHEN
-
-Customer segmentation based on purchase amount.
-
-Product price categorization.
-
-Payment status classification.
-
-Order status categorization.
-
-8. Views & Stored Procedures
-
-Customer order details view.
-
-Monthly sales summary view.
-
-Retrieve orders using customer ID.
-
-Update product prices.
-
-Insert customer records.
-
-Delete cancelled orders.
-
-Key Business Insights
-
-The project is designed to answer practical business questions such as:
-
-Which products generate the highest sales?
-
-Which product categories contribute the most revenue?
-
-Who are the customers with the highest purchase activity?
-
-Which customers have never placed an order?
-
-What is the distribution of successful, failed and pending payments?
-
-How does revenue change over time?
-
-Project Structure
-
-E-Commerce-SQL-Project/
-│
+```text
+ecommerce-sql-analysis/
 ├── Dataset/
 │   ├── customers.csv
 │   ├── products.csv
 │   ├── orders.csv
 │   ├── order_items.csv
 │   └── payments.csv
-│
 ├── SQL/
-│   ├── 01_Table_Creation.sql
-│   ├── 02_Basic_Operations.sql
-│   ├── 03_Aggregate_Functions.sql
-│   ├── 04_Joins.sql
-│   ├── 05_Subqueries.sql
-│   ├── 06_Window_Functions.sql
-│   ├── 07_CTE.sql
-│   └── 08_Case_Views_Procedures.sql
-│
+│   ├── 01_table_creation.sql
+│   ├── 02_basic_operations.sql
+│   ├── 03_aggregate_functions.sql
+│   ├── 04_joins.sql
+│   ├── 05_subqueries.sql
+│   ├── 06_window_functions.sql
+│   ├── 07_ctes.sql
+│   └── 08_case_views_procedures.sql
 └── README.md
+```
 
-Note: Update the filenames in this structure to match the actual files in your GitHub repository.
+*The structure above is a suggested organization. Adjust filenames and folders to match the files in this repository.*
 
-Project Status
+## Project Status
 
-🚧 In Progress
+**In progress** — foundational SQL and aggregate queries have been practised. The current focus is on joins and multi-table reporting. Advanced SQL topics will be added as the project develops.
 
-Currently working on SQL Joins and multi-table business reporting. Additional concepts, including subqueries, window functions, CTEs, views and stored procedures, will be implemented as the project progresses.
+## Learning Outcomes
 
-Learning Outcomes
+- Design relational tables with primary and foreign keys.
+- Write SQL queries to retrieve, filter, and summarize data.
+- Apply aggregate functions and joins to business scenarios.
+- Combine data from multiple tables to build reports.
+- Translate business questions into SQL queries.
 
-Designed a relational database using PostgreSQL.
+## Author
 
-Practiced primary keys and foreign key relationships.
-
-Developed SQL queries for business analysis.
-
-Applied aggregate functions and different types of joins.
-
-Learned to retrieve insights from multiple related tables.
-
-Improved SQL problem-solving skills using real-world business scenarios.
-
-Author
-
-Raghunath
-
+**Raghunath**  
 Aspiring Data Analyst | SQL | PostgreSQL | Python | Power BI | Excel
-
-⭐ If you find this project useful, feel free to explore the repository.
