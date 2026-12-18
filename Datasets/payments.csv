@@ -1,0 +1,121 @@
+payment_id,order_id,payment_method,amount,payment_status
+MU3WJS,OX0ZCR,Debit Card,4496.0,Pending
+MZZBA4,OPJCGW,Credit Card,24995.6,Pending
+MINYNA,OIBM1U,Credit Card,3056.6,Successful
+M4CHSS,OZBKNS,Credit Card,45994.0,Failed
+M7GWWG,OP61NM,UPI,2998.0,Successful
+MT2KKN,OUHKRS,Net Banking,29819.9,Failed
+MYFR12,OB1GYM,Cash on Delivery,37850.3,Successful
+MAEYL1,OCUF28,Net Banking,5019.15,Successful
+MLMUQ6,OHP95X,Cash on Delivery,26596.2,Pending
+MRICH2,O7NJB7,Cash on Delivery,4508.85,Successful
+MN0DRZ,OBKGMM,Debit Card,5076.95,Failed
+MUUIAO,OCSOFQ,UPI,18897.3,Successful
+MC3AHR,OIK8F2,Debit Card,25713.6,Successful
+MDBSG3,OJ4V0C,Cash on Delivery,7495.1,Successful
+MVKLNQ,OQ93GL,Cash on Delivery,27996.0,Pending
+MD08LQ,OL6QNM,Net Banking,8736.55,Pending
+MYN7MN,OAVHPS,UPI,7027.3,Successful
+M9UEYK,OV9ZDG,Debit Card,3497.0,Successful
+MX12WM,O9MZ3L,UPI,28894.2,Successful
+MGT6OV,ON6O6L,Cash on Delivery,24496.0,Pending
+M22F95,O1C36T,Cash on Delivery,3236.4,Successful
+M0ONN6,OYSZ7P,UPI,6423.2,Successful
+MMU5I6,ODVFHC,Cash on Delivery,26596.2,Pending
+MRIZAO,O11HM9,Debit Card,2697.0,Successful
+M24RMF,O36R0U,Cash on Delivery,29003.8,Successful
+MPKG65,OZ1FT0,UPI,39443.55,Pending
+MYIXK6,OHHQRU,Debit Card,51792.6,Failed
+MPQ7LJ,O2SA5R,UPI,57240.15,Successful
+MO4UKF,OKX8NH,Credit Card,16156.2,Successful
+MJI3N7,OJ60F9,Net Banking,48943.25,Pending
+MLYGVW,ODYN1Y,Cash on Delivery,12503.9,Successful
+MZ7ZTB,O9IP7W,Credit Card,22644.15,Successful
+MYMSU2,OS26F6,Debit Card,4497.0,Successful
+MR2MXF,OQFGG0,Debit Card,8393.2,Failed
+MNBPR0,OTP2CK,UPI,14094.0,Successful
+MZU50M,O3IGYX,Debit Card,10446.15,Successful
+M24SSR,OGNN1O,UPI,15870.6,Successful
+MSMNHP,OSM4CJ,Net Banking,8095.1,Successful
+MXDUSN,ORSP19,Cash on Delivery,2038.3,Successful
+M2SW5I,O5U1UG,Debit Card,29745.75,Successful
+M36A89,OFY1UC,Credit Card,26843.85,Successful
+ML3HQ0,O987JU,Debit Card,6893.0,Successful
+ML9OFC,OSDQLX,Net Banking,24245.7,Successful
+M7255J,OXOR0C,UPI,18246.25,Successful
+MNBNOW,OFKKB0,Net Banking,5695.0,Failed
+MG8MJN,OP794K,Debit Card,1708.1,Failed
+MF089W,O1SC23,Cash on Delivery,7972.4,Successful
+MUAQT5,OF46W9,Net Banking,27052.2,Successful
+MCST1W,OIULSO,UPI,6999.0,Successful
+M0PFCT,OAG574,Credit Card,14863.8,Successful
+M3ZTHY,OM927U,Debit Card,3175.1,Pending
+M2J96Y,OMTBV6,Net Banking,12275.3,Successful
+MN0DDE,OKAXEL,Credit Card,254.15,Successful
+MZTQ8H,OGNH8Z,Debit Card,5497.85,Successful
+MNZS6T,OKUEUJ,UPI,5295.4,Successful
+M8KXKD,OFYMS1,Cash on Delivery,9545.15,Successful
+MARJWS,O3TYYT,Cash on Delivery,4315.2,Successful
+MOV4M1,OOOSI9,Debit Card,18192.6,Failed
+M082GX,ORI8NM,Cash on Delivery,18045.3,Successful
+MBSU8I,OJH3SK,Net Banking,18701.5,Successful
+MSAKQL,OZCX13,Credit Card,32810.05,Failed
+MSTG8I,O7YCTI,Cash on Delivery,33992.0,Successful
+M7ZYGC,OIEXP1,Credit Card,47992.0,Successful
+MTGS89,OPS0VX,UPI,1828.25,Failed
+M7CJ31,OJ3LL6,Credit Card,7716.65,Pending
+MAGOLJ,OYX32N,Cash on Delivery,36621.95,Pending
+MUW5UV,OZSYR7,Net Banking,20997.0,Successful
+MZD54N,OS66Y1,Credit Card,1499.0,Pending
+MZHN17,O6VC4N,Net Banking,27450.25,Pending
+MMVUQ6,OCJL86,Credit Card,23072.6,Successful
+M7HOUB,OUHPIM,Cash on Delivery,40492.5,Successful
+M5HHQF,OOIZNK,Net Banking,39893.85,Successful
+MO4CHU,OP7V6V,Net Banking,5214.2,Successful
+M8KH6L,O27OSJ,Net Banking,26246.25,Successful
+MHEQ87,OMO6CC,Credit Card,6084.5,Failed
+MKKT6X,O58KO1,Credit Card,5096.0,Successful
+M5XTTP,O2VEID,UPI,5021.05,Failed
+MXX7AK,OQIB6D,Debit Card,4420.45,Successful
+M0E8LS,OJTEL8,UPI,28093.2,Successful
+MVM1SZ,O3OYZV,Cash on Delivery,10089.6,Pending
+MMVBH9,OR0XBQ,Debit Card,28888.65,Pending
+MYM4CD,OTPM3R,Credit Card,19451.45,Failed
+MOAIER,O2NN9L,Cash on Delivery,5678.05,Successful
+MH6XIM,ORJSH6,Net Banking,12598.2,Successful
+M7613U,O83DB4,Credit Card,13733.5,Pending
+MBJ6NP,OJK0ND,Debit Card,6298.2,Successful
+MB73R3,ON6RV3,Net Banking,32900.65,Successful
+MY6S6Y,OQLSSY,Cash on Delivery,1798.0,Successful
+MHNLXP,OEBAW0,Net Banking,14846.3,Successful
+MUAYOH,OJKVWU,Debit Card,3177.35,Successful
+MMAPIZ,O9BK7J,Debit Card,8496.0,Successful
+MIGY1Q,OY3OS8,Debit Card,23035.3,Successful
+MPR69A,OHC39T,Credit Card,1797.2,Failed
+M9L2U9,O20MWR,Net Banking,7791.55,Successful
+MPK7Q3,OP7ZZV,Credit Card,26005.5,Successful
+M3L94F,OOM99H,Net Banking,35996.0,Successful
+MFKP8X,OYTFTF,UPI,4998.0,Successful
+MWVIC0,O3WXXT,UPI,30543.9,Failed
+MHB1KS,OGU99E,Credit Card,8361.9,Successful
+MH31VW,OKWT3Z,Cash on Delivery,9051.55,Successful
+MUHVBH,ONX53A,UPI,6999.0,Failed
+M90PDN,OA1M9J,Credit Card,13412.35,Pending
+MDE272,OKL232,UPI,13291.0,Successful
+MHBK7Q,OMINM5,Cash on Delivery,20997.0,Pending
+M0FGXW,O86IUY,UPI,5516.15,Successful
+MTM1SD,ONH33T,Net Banking,20846.15,Pending
+M9OI2X,OBKF79,UPI,1022.15,Failed
+MN4DNH,OKP3E9,Cash on Delivery,27164.3,Failed
+M6L6YR,OH49T8,Credit Card,14397.3,Successful
+MZ6IB5,O7AAPZ,UPI,18897.3,Successful
+MDBELA,O6M5CO,Credit Card,29332.05,Failed
+MY3G8Z,O10MQ8,Credit Card,31495.2,Successful
+MXOLGC,OK247P,UPI,2278.1,Successful
+M5CDG2,O3639P,Debit Card,1921.15,Successful
+MQV1KK,OEZPFU,Cash on Delivery,9141.9,Failed
+MX3F48,OHYNND,Cash on Delivery,33615.05,Successful
+MH7YJS,ORP9XY,Net Banking,15109.2,Failed
+MXB5U8,OT6CQF,UPI,1499.0,Successful
+MZBL0O,OSD6VS,Debit Card,29630.2,Successful
+MGZJ08,OGIHMM,UPI,764.15,Failed

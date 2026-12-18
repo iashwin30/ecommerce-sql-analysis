@@ -1,0 +1,101 @@
+product_id,product_name,category,price,stock
+PX5C36,Wireless Mouse,Electronics,799,222
+PN5KDY,Bluetooth Speaker,Electronics,2499,168
+PKQD8F,USB-C Hub,Electronics,1299,157
+POEXCG,Mechanical Keyboard,Electronics,2999,190
+PMKMAD,Power Bank,Electronics,1499,21
+PAALTH,Webcam,Electronics,1899,68
+PM2R8M,Headphones,Electronics,1799,30
+P5GKAL,Smart Watch,Electronics,3499,231
+PBLI75,Mixer Grinder,Home & Kitchen,2499,107
+PGFV75,Electric Kettle,Home & Kitchen,1199,126
+P2VDPZ,Air Fryer,Home & Kitchen,5999,223
+PNT4R0,Water Bottle,Home & Kitchen,399,51
+PZOL3N,Storage Set,Home & Kitchen,699,100
+P7LRHP,Desk Lamp,Home & Kitchen,899,181
+PV4199,Cookware Set,Home & Kitchen,2499,189
+PYNFKY,Vacuum Cleaner,Home & Kitchen,7999,175
+PLCNJA,Backpack,Fashion,1299,165
+PIAJIR,Running Shoes,Fashion,2499,53
+PQYNU9,Wrist Watch,Fashion,1999,196
+PQJ9BW,Cotton Shirt,Fashion,799,51
+P5QJSW,Sunglasses,Fashion,999,107
+P8D4M9,Wallet,Fashion,699,246
+PNRGXH,Travel Bag,Fashion,1999,186
+PUUU9F,Jacket,Fashion,2499,66
+PZUAFB,SQL for Analysts,Books,599,93
+PTLYMN,Python Handbook,Books,499,68
+PR9522,Data Visualization,Books,699,216
+PCXOJQ,Business Analytics,Books,549,112
+P3FNRY,Database Design,Books,799,26
+PONIQJ,Excel Mastery,Books,399,243
+PIYE83,Power BI Guide,Books,649,234
+PZDAH1,Statistics Basics,Books,449,90
+PCXQYJ,Yoga Mat,Sports,799,177
+P7I1M6,Dumbbell Set,Sports,2499,111
+PEG8I4,Cricket Kit,Sports,4999,127
+PHCWWT,Fitness Band,Sports,1499,77
+PM3LTK,Cycling Helmet,Sports,1799,73
+PLI89Y,Badminton Racket,Sports,1299,153
+PCM7Y5,Skipping Rope,Sports,299,77
+PILTAM,Gym Gloves,Sports,499,159
+P4L2WW,USB Flash Drive,Electronics,499,192
+PZ2Z2V,Wireless Earbuds,Electronics,1999,121
+PZKL17,Laptop Stand,Electronics,899,42
+PEJ3X1,Portable SSD,Electronics,5999,54
+PM0544,HDMI Adapter,Electronics,499,258
+PL6TBT,Smartphone Charger,Electronics,699,185
+P9RXES,Bluetooth Keyboard,Electronics,1599,23
+PD8QE3,Wi-Fi Router,Electronics,2299,137
+PPJD6L,LED Monitor,Electronics,8999,112
+P1KKH7,Gaming Mouse Pad,Electronics,499,284
+PCGMES,Tablet Sleeve,Electronics,699,205
+PTTMG7,Webcam Cover,Electronics,199,287
+PNVPIY,Non-stick Frying Pan,Home & Kitchen,799,108
+PWXATI,Ceramic Dinner Set,Home & Kitchen,1999,264
+PYOOVJ,Cotton Bedsheet,Home & Kitchen,1299,51
+PGUOWV,Food Storage Containers,Home & Kitchen,599,281
+PSVDXD,Toaster,Home & Kitchen,1499,116
+PRGBLY,Hand Blender,Home & Kitchen,999,209
+PPHOPJ,Digital Kitchen Scale,Home & Kitchen,699,213
+PN042W,Insulated Flask,Home & Kitchen,799,236
+PVM11E,Clothes Hanger Set,Home & Kitchen,349,22
+PSYN5T,Wall Clock,Home & Kitchen,699,61
+PL95ZC,Laundry Basket,Home & Kitchen,599,255
+P49D4U,Floor Mat,Home & Kitchen,499,276
+POY9I7,Denim Jeans,Fashion,1499,28
+PZ1BGT,Leather Belt,Fashion,599,273
+PENWFN,Running T-shirt,Fashion,599,23
+PPWL8I,Formal Shoes,Fashion,2299,144
+P2OZCP,Canvas Sneakers,Fashion,1799,91
+P23WIO,Sling Bag,Fashion,999,197
+PY2KPA,Travel Pouch,Fashion,299,56
+PTIVZR,Winter Scarf,Fashion,499,20
+PQCT5S,Sports Socks,Fashion,199,145
+P78C67,Analog Watch,Fashion,1299,283
+PH5VGH,SQL Query Cookbook,Books,699,135
+P0XI4G,Practical Python Projects,Books,799,26
+P04QDE,Modern Database Systems,Books,899,23
+PEK96D,Data Storytelling Handbook,Books,499,177
+P9IIIC,Statistics for Business,Books,599,112
+P24EQK,Advanced Excel Formulas,Books,499,181
+PEP67S,Introduction to Machine Learning,Books,899,150
+PYWGUP,Power BI Dashboard Guide,Books,599,279
+PWQPXT,Resistance Bands,Sports,399,236
+PJXLED,Football,Sports,799,23
+PVNILZ,Table Tennis Set,Sports,999,151
+PZKM2J,Adjustable Kettlebell,Sports,1999,141
+P984GT,Trekking Backpack,Sports,2499,131
+PFNAQK,Waterproof Gym Bag,Sports,1199,110
+PKF5CD,Tennis Ball Pack,Sports,399,273
+PMOHHZ,Foam Roller,Sports,899,174
+PLO1K6,Face Wash,Beauty,249,55
+PJ4Z71,Moisturizing Lotion,Beauty,399,237
+PAMSC6,Sunscreen SPF 50,Beauty,499,57
+PXICG3,Shampoo,Beauty,299,34
+PJURYB,Hair Conditioner,Beauty,279,15
+P5MUF2,Beard Grooming Kit,Beauty,699,82
+P4LE90,Body Wash,Beauty,249,73
+PB1X4W,Skin Care Gift Set,Beauty,1299,182
+P71BHF,Premium Basmati Rice 5kg,Grocery,699,140
+P66G9H,Organic Green Tea,Grocery,299,145
