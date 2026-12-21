@@ -158,15 +158,15 @@ ecommerce-sql-analysis/
 │   ├── order_items.csv
 │   └── payments.csv
 ├── SQL/
-│   ├── 01_table_creation.sql
-│   ├── 02_basic_operations.sql
-│   ├── 03_aggregate_functions.sql
-│   ├── 04_joins.sql
-│   ├── 05_subqueries.sql
-│   ├── 06_window_functions.sql
-│   ├── 07_ctes.sql
-│   ├── 08_case_when.sql
-│   └── 09_views_procedures.sql
+│   ├── Table_Creation.sql
+│   ├── 01_Basic_SQL_Operations.sql
+│   ├── 02_Aggregate_Functions.sql
+│   ├── 03_Joins.sql
+│   ├── 04_Subqueries.sql
+│   ├── 05_Windows_Functions.sql
+│   ├── 06_CTE_Analysis.sql
+│   ├── 07_Case_Statements.sql
+│   └── 08_Views_Procedures.sql
 ├── Screenshots/
 │   ├── Task_01_Basic_Operations/
 │   ├── Task_02_Aggregate_Functions/
@@ -174,7 +174,7 @@ ecommerce-sql-analysis/
 │   ├── Task_04_Subqueries/
 │   ├── Task_05_Window_Functions/
 │   ├── Task_06_CTE/
-│   ├── Task_07_CASE_WHEN/
+│   ├── Task_07_CASE_Statements/
 │   └── Task_08_Views_Procedures/
 └── README.md
 ```
@@ -185,7 +185,6 @@ ecommerce-sql-analysis/
 
 **In progress.** The project is being completed task by task. SQL scripts and query-output screenshots are organised by task number so each result can be matched to its assignment question.
 
-Update this section as each task is completed. Keep screenshots in the matching `Screenshots/Task_XX_.../` folder, and add only selected highlights to this README to keep it concise.
 
 ## Learning Outcomes
 
