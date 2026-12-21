@@ -42,7 +42,6 @@ from products
 order by price desc;
 
 
-
 -- 7.3. Display payment status as Successful, Failed or Pending.
 
 select
@@ -74,4 +73,10 @@ select
         else 'Unknown'
     end as delivery_category
 from orders;
+
+
+
+
+
+
 

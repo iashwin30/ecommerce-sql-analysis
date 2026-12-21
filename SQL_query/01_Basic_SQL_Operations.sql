@@ -26,7 +26,7 @@ where order_date >= '2025-12-01' and order_date < '2026-01-01';
 
 select customer_name
 from customers
-where customer_name ilike 'A%' 
+where customer_name ilike 'A%';
 
 
 --1.5. Update the stock quantity of a particular product.
@@ -34,8 +34,32 @@ where customer_name ilike 'A%'
 update products set stock = 50 
 where product_name = 'Jacket';
 
+
 --1.6. Delete cancelled test orders.
 
+begin;
+
+select * from orders 
+where order_status = 'Cancelled';
+
 delete from orders
-where order_status = 'Cancelled'
+where order_status = 'Cancelled';
+
+commit;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

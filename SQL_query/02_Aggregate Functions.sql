@@ -9,10 +9,8 @@ on p.product_id = oi.product_id;
 
 --2.2. Find the average product price.
 
-
 select round (avg(price),2) as product_price
 from products;
-
 
 --2.3. Count the total number of orders.
 
@@ -46,10 +44,6 @@ select customer_id, count(*) as total_orders
 from orders
 group by customer_id
 order by total_orders desc;
-
-
-
-
 
 
 

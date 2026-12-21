@@ -29,7 +29,6 @@ on c.customer_id = o.customer_id
 group by c.customer_id,c.customer_name
 having count(o.order_id)=0;
 
-
 -- 3.4. Display order details along with payment information.
 
 select o.order_id,
@@ -81,14 +80,5 @@ on oi.product_id = p.product_id
 inner join payments as g
 on o.order_id= g.order_id
 
-order by o.order_date desc;
-
-
-
-
-
-
-
-
-
-
+order by o.order_date desc
+limit 10;

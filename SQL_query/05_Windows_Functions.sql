@@ -72,7 +72,6 @@ from customer_data
 order by order_date asc;
 
 
-
 -- 5.5. Find each product's sales contribution within its category.
 
 with product_sales  as (
@@ -91,11 +90,3 @@ select product_name,
 	ROUND(total_sales * 100.0 / sum(total_sales) over (partition by category),2) as sales_contribution_percentage
 from product_sales
 order by category, sales_contribution_percentage desc;
-
-
-
-		
-
-
-
-

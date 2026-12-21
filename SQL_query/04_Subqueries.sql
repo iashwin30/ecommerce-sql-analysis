@@ -5,7 +5,7 @@ select product_name,price
 from products 
 where price >
 (select avg(price)
-from products)
+from products);
 
 
 -- 4.2. Find customers who placed more orders than the average number of orders per customer.
@@ -25,7 +25,6 @@ from orders
 group by customer_id) as customer_orders
 )
 order by total_orders desc;
-
 
 -- 4.3. Find the second-highest product price.
 

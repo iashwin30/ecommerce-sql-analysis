@@ -24,6 +24,7 @@ from customer_data
 order by total_purchase desc
 limit 5;
 
+
 -- 6.2. Calculate monthly revenue.
 
 with monthly_sales as (
@@ -44,6 +45,7 @@ select
 from monthly_sales
 order by sales_month;
 
+
 -- 6.3. Identify customers who placed more than 3 orders.
 
 with customer_orders as (
@@ -63,6 +65,8 @@ select
 from customer_orders
 where total_orders > 3
 order by total_orders desc;
+
+-- As there are no customers who are placed more than 3 orders in the dataset.
 
 
 -- 6.4. Find category-wise sales performance.
@@ -88,7 +92,3 @@ select
     total_revenue
 from category_sales
 order by total_revenue desc;
-
-
-
-
