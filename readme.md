@@ -43,34 +43,97 @@ The database contains five related tables:
 | Payments | 120 |
 | **Total** | **744** |
 
-## SQL Skills & Analysis
+## SQL Tasks & Questions
 
-The project is being developed progressively, from foundational SQL to more advanced concepts.
+The project follows the practical assignment and is organised into eight task groups, covering beginner to advanced PostgreSQL concepts.
 
-### Basic SQL
-- `SELECT`, `WHERE`, and `ORDER BY`
-- Pattern matching with `LIKE`
-- `UPDATE` and `DELETE`
+### Task 1 – Basic SQL Operations
+1. Display all customers from Chennai.
+2. Find products whose price is greater than ₹1,000.
+3. Display orders placed during a particular month.
+4. Find customers whose names start with `A`.
+5. Update the stock quantity of a particular product.
+6. Delete cancelled test orders.
 
-### Aggregate Functions
-- `SUM()`, `AVG()`, `COUNT()`, `MIN()`, and `MAX()`
-- `GROUP BY` and `HAVING`
-- Revenue, average price, order counts, top-selling products, and category-wise sales
+**Concepts:** `SELECT`, `WHERE`, filtering, `LIKE`, `UPDATE`, and `DELETE`.
 
-### Joins
-- `INNER JOIN` and `LEFT JOIN`
-- Joining multiple related tables
-- Customer order details
-- Products and quantities sold
-- Customers with no orders
-- Order, product, customer, and payment reporting
+### Task 2 – Aggregate Functions
+1. Calculate total revenue.
+2. Find the average product price.
+3. Count the total number of orders.
+4. Find the highest-selling product.
+5. Calculate total sales category-wise.
+6. Find the total orders placed by each customer.
 
-### Further Topics — Planned
-- **Subqueries:** Above-average product prices, customer order comparisons, and products never ordered
-- **Window functions:** Rankings, row numbers, running totals, and sales contribution
-- **CTEs:** Top customers, monthly revenue, and category performance
-- **CASE WHEN:** Customer, product, payment, and order categorization
-- **Views and stored procedures:** Reusable reports and common database operations
+**Concepts:** `SUM()`, `AVG()`, `COUNT()`, `MIN()`, `MAX()`, `GROUP BY`, and `HAVING`.
+
+### Task 3 – Joins
+1. Display customer names along with their order details.
+2. Display product names and their quantities sold.
+3. Find customers who have never placed an order.
+4. Display order details along with payment information.
+5. Generate a complete report containing customer, product, order, and payment details.
+
+**Concepts:** `INNER JOIN`, `LEFT JOIN`, and multi-table joins.
+
+### Task 4 – Subqueries
+1. Find products whose price is greater than the average product price.
+2. Find customers who placed more orders than the average number of orders per customer.
+3. Find the second-highest product price.
+4. Find customers who have placed at least one order.
+5. Find products that have never been ordered.
+
+**Concepts:** Scalar and correlated subqueries, `IN`, `EXISTS`, and comparison operators.
+
+### Task 5 – Window Functions
+1. Rank products based on total sales.
+2. Find the top 3 customers based on revenue.
+3. Calculate the running total of daily sales.
+4. Assign row numbers to orders based on order date for each customer.
+5. Find each product's sales contribution within its category.
+
+**Concepts:** `RANK()`, `DENSE_RANK()`, `ROW_NUMBER()`, and aggregate window functions.
+
+### Task 6 – Common Table Expressions (CTEs)
+1. Find the top 5 customers based on total purchase amount.
+2. Calculate monthly revenue.
+3. Identify customers who placed more than 3 orders.
+4. Find category-wise sales performance.
+
+**Concepts:** `WITH` clause, CTEs, aggregation, and multi-step queries.
+
+### Task 7 – CASE WHEN
+1. Categorize customers based on their purchase amount:
+   - Above ₹50,000 – Premium
+   - ₹20,000–₹50,000 – Regular
+   - Below ₹20,000 – Basic
+2. Categorize products based on price.
+3. Display payment status as Successful, Failed, or Pending.
+4. Categorize orders based on delivery status.
+
+**Concepts:** `CASE`, `WHEN`, `THEN`, `ELSE`, and conditional categorization.
+
+### Task 8 – Views and Stored Procedures
+1. Create a view for customer order details.
+2. Create a view for monthly sales summary.
+3. Create a stored procedure to retrieve orders using customer ID.
+4. Create a stored procedure to update product prices.
+5. Create a stored procedure to insert new customer records.
+6. Create a stored procedure to delete cancelled orders.
+
+**Concepts:** `CREATE VIEW`, stored procedures, parameters, and database operations.
+
+## SQL Skills Practised
+
+- Data retrieval, filtering, sorting, and pattern matching
+- Data modification using `UPDATE` and `DELETE`
+- Aggregate calculations and grouped analysis
+- Relational joins across multiple tables
+- Subqueries and nested queries
+- Window functions and running totals
+- CTEs for readable, multi-step queries
+- Conditional logic using `CASE WHEN`
+- Views and stored procedures
 
 ## Business Questions
 
@@ -102,7 +165,17 @@ ecommerce-sql-analysis/
 │   ├── 05_subqueries.sql
 │   ├── 06_window_functions.sql
 │   ├── 07_ctes.sql
-│   └── 08_case_views_procedures.sql
+│   ├── 08_case_when.sql
+│   └── 09_views_procedures.sql
+├── Screenshots/
+│   ├── Task_01_Basic_Operations/
+│   ├── Task_02_Aggregate_Functions/
+│   ├── Task_03_Joins/
+│   ├── Task_04_Subqueries/
+│   ├── Task_05_Window_Functions/
+│   ├── Task_06_CTE/
+│   ├── Task_07_CASE_WHEN/
+│   └── Task_08_Views_Procedures/
 └── README.md
 ```
 
@@ -110,7 +183,9 @@ ecommerce-sql-analysis/
 
 ## Project Status
 
-**In progress** — foundational SQL and aggregate queries have been practised. The current focus is on joins and multi-table reporting. Advanced SQL topics will be added as the project develops.
+**In progress.** The project is being completed task by task. SQL scripts and query-output screenshots are organised by task number so each result can be matched to its assignment question.
+
+Update this section as each task is completed. Keep screenshots in the matching `Screenshots/Task_XX_.../` folder, and add only selected highlights to this README to keep it concise.
 
 ## Learning Outcomes
 
